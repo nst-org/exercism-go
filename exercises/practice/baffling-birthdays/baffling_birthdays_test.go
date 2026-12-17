@@ -74,7 +74,8 @@ func TestRandomBirthdays_RandomMonths(t *testing.T) {
 	for _, date := range birthdates {
 		months[date.Month()]++
 	}
-	for month, count := range months {
+	for month := time.January; month <= time.December; month++ {
+		count := months[month]
 		if float64(count) < (1-errBand)*avg || float64(count) > (1+errBand)*avg {
 			t.Fatalf("RandomBirthdates(%d) has %d dates in %v; expected a uniform distribution (about %v per month)", randomSampleSize, count, month, avg)
 		}
