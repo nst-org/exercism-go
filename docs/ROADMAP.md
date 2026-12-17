@@ -67,7 +67,7 @@ This document provides an overview of the main topics that contributors and main
 - `Buffer`, `io.Reader`/`io.Writer`
 - `typed-parameters` (generics)
 - `context`
-- time helpers (ticket, sleep, etc.)
+- time helpers (ticker, sleep, etc.)
 - `reflection`
 - `unsafe`
 - `init`
