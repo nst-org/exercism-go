@@ -148,6 +148,11 @@ func TestRemoveEndOfLineText(t *testing.T) {
 			text:        "[INF] end-of-line23033 Network Failure end-of-line27",
 			expected:    "[INF]  Network Failure ",
 		},
+		{
+			description: "message without end-of-line markers",
+			text:        "[INF] System running normally",
+			expected:    "[INF] System running normally",
+		},
 	}
 	for _, tc := range tests {
 		t.Run(tc.description, func(t *testing.T) {
