@@ -72,12 +72,12 @@ Single line comments are preceded by `//` and multiline comments are inserted be
 package greeting
 
 // Hello is a public function.
-func Hello (name string) string {
-    return hi(name)
+func Hello(name string) string {
+	return hi(name)
 }
 
 // hi is a private function.
-func hi (name string) string {
-    return "hi " + name
+func hi(name string) string {
+	return "hi " + name
 }
 ```
