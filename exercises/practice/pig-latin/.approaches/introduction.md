@@ -9,6 +9,8 @@ Another approach is to use [map][map]s for look-up and use either an index into 
 ## General guidance
 
 At the time of writing only four rules need to be handled, but if they have similar output, they don't need to be handled completely separately.
+For example, Rules 2, 3 and 4 all do the same thing: split the word, move the first part to the end, and add `"ay"`.
+They only differ in where the split happens (before the first vowel, after `"qu"`, or before `"y"`), so one loop can handle all three, as in the solutions below.
 
 ## Approach: map lookups
 
