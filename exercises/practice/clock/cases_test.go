@@ -5,6 +5,7 @@ package clock
 // Source: exercism/problem-specifications
 // Commit: 25c2ae5 build(deps): bump fast-uri from 3.1.0 to 3.1.2 (#2653)
 
+// Create a clock from hours (h) and minutes (m) and check its 24-hour "HH:MM" output
 type testCaseTime struct {
 	description string
 	h, m        int
