@@ -27,13 +27,16 @@ If you don't specify a starting index, it defaults to 0.
 If you don't specify an ending index, it defaults to the length of the slice.
 
 ```go
-newSlice := withData[2:4]
+newSlice1 := withData[2:4]
 // => []int{2,3}
-newSlice := withData[:2]
+
+newSlice2 := withData[:2]
 // => []int{0,1}
-newSlice := withData[2:]
+
+newSlice3 := withData[2:]
 // => []int{2,3,4,5}
-newSlice := withData[:]
+
+newSlice4 := withData[:]
 // => []int{0,1,2,3,4,5}
 ```
 
